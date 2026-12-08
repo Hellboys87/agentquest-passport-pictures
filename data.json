@@ -1,0 +1,1 @@
+{"note":"PLACEHOLDER values. The badge has not been minted yet; a reviser replaces token_id, streak_days and wallet with the real badge data once the user sends them, and re-renders entry.png before submit.","streak_days":3,"token_id":"0000","wallet":"0x..."}
